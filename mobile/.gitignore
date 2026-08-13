@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.java
+*.kt
+*.log
+.DS_Store

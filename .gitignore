@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.db
+
+# Node / Expo (no native Java/Kotlin in repo)
+node_modules/
+.expo/
+mobile/android/
+mobile/ios/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+android/app/build/
+ios/Pods/
+android/.gradle/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Test
+.coverage
+htmlcov/
+.pytest_cache/
+backend/test_data/
+
+# CSV data (local only — use .gitkeep + README in data/)
+backend/data/*.csv
+backend/data/*.xlsx
+!backend/data/.gitkeep
+!backend/data/README.md
